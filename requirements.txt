@@ -1,0 +1,9 @@
+ultralytics
+onnxruntime
+pycocotools
+opencv-python
+numpy
+pandas
+matplotlib
+tqdm
+pycocotools
