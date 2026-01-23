@@ -70,11 +70,6 @@ data/coco/subset/
     └── instances_val2017_subset.json
 Bu komut şunları üretir:
 
-data/coco/subset/
-├── images/        # seçilen 400 jpg buraya kopyalanır
-└── annotations/
-    └── instances_val2017_subset.json
-
 pip install -r requirements.txt
 python benchmark.py --backend both --images 300 --out results/
 
