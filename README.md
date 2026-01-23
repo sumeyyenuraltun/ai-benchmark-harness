@@ -63,12 +63,13 @@ Bunları şu yapıya yerleştir:
 python src/data/make_coco_subset.py
 
 make_coco_subset.py kodu çalıştırılınca COCO val2017 içinden rastgele 400 görsel seçilir ve subset oluşturulur:
+Bu komut şunları üretir:
 
 data/coco/subset/
 ├── images/        # seçilen 400 jpg buraya kopyalanır
 └── annotations/
     └── instances_val2017_subset.json
-Bu komut şunları üretir:
+
 
 pip install -r requirements.txt
 python benchmark.py --backend both --images 300 --out results/
