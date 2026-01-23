@@ -45,6 +45,34 @@ performans değişimlerini ölçebilen tekrar üretilebilir bir değerlendirme a
 ## Çalıştırma Talimatı
 
 ```bash
+Bu proje COCO 2017 val üzerinden çalışır. Aşağıdaki dosyalar bilgisayarında bulunmalı:
+
+- `val2017/` görüntü klasörü (JPG’ler)
+- `instances_val2017.json` annotation dosyası
+
+Bunları şu yapıya yerleştir:
+
+  data/
+└── coco/
+├── images/
+│ └── val2017/ # COCO val2017 jpg dosyaları
+└── annotations/
+└── instances_val2017.json # COCO annotation
+
+COCO val2017 içinden rastgele 400 görsel seçilir ve subset oluşturulur:
+
+python src/data/make_coco_subset.py
+data/coco/subset/
+├── images/        # seçilen 400 jpg buraya kopyalanır
+└── annotations/
+    └── instances_val2017_subset.json
+Bu komut şunları üretir:
+
+data/coco/subset/
+├── images/        # seçilen 400 jpg buraya kopyalanır
+└── annotations/
+    └── instances_val2017_subset.json
+
 pip install -r requirements.txt
 python benchmark.py --backend both --images 300 --out results/
 
