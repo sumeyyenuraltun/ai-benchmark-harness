@@ -59,9 +59,11 @@ Bunları şu yapıya yerleştir:
 └── annotations/
 └── instances_val2017.json # COCO annotation
 
-COCO val2017 içinden rastgele 400 görsel seçilir ve subset oluşturulur:
 
 python src/data/make_coco_subset.py
+
+make_coco_subset.py kodu çalıştırılınca COCO val2017 içinden rastgele 400 görsel seçilir ve subset oluşturulur:
+
 data/coco/subset/
 ├── images/        # seçilen 400 jpg buraya kopyalanır
 └── annotations/
