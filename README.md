@@ -52,15 +52,15 @@ python benchmark.py --backend both --images 300 --out results/
 ```
 
 ## Üretilen Çıktı
-
+```bash
 results/
 ├── latency.csv # Ortalama gecikme süreleri
 ├── metrics.csv # mAP metrikleri
 ├── parity.csv # Backend tutarlılık sonuçları
 └── latency_tradeoff.png # Hız karşılaştırma grafiği
-
+```
 ## Dosya Yapısı
-
+```bash
 ai-benchmark-harness/
 ├── benchmark.py  
 ├── src/
@@ -69,3 +69,4 @@ ai-benchmark-harness/
 ├── data/
 ├── results/
 └── requirements.txt
+```
